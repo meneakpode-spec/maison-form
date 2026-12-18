@@ -1,0 +1,143 @@
+
+.product-card {
+  min-width: 0;
+}
+
+.product-image-wrap {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--light-grey);
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: white;
+  color: var(--black);
+  padding: 8px 11px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.product-favourite {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: white;
+  color: var(--black);
+  border: none;
+  border-radius: 50%;
+  transition: 0.2s ease;
+}
+
+.product-favourite:hover,
+.product-favourite.liked {
+  color: #C65E65;
+}
+
+.product-add-btn {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: rgba(23, 23, 23, 0.94);
+  color: white;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  transform: translateY(100%);
+  transition: transform 0.3s ease, background 0.2s ease;
+}
+
+.product-card:hover .product-add-btn,
+.product-add-btn:focus-visible {
+  transform: translateY(0);
+}
+
+.product-add-btn:hover {
+  background: var(--accent);
+}
+
+.product-information {
+  padding: 17px 0;
+}
+
+.product-category {
+  color: var(--grey);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.product-information h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 9px 0;
+}
+
+.product-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.product-view-link {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border);
+  transition: 0.2s ease;
+}
+
+.product-view-link:hover {
+  background: var(--black);
+  color: white;
+}
+
+@media (max-width: 650px) {
+  .product-add-btn {
+    transform: translateY(0);
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .product-information h3 {
+    font-size: 16px;
+  }
+}
+
+@media (hover: none) {
+  .product-add-btn {
+    transform: translateY(0);
+  }
+}

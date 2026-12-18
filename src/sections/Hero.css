@@ -1,0 +1,224 @@
+
+.fashion-hero {
+  background: #FAF9F6;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  padding: 55px 0;
+  overflow: hidden;
+}
+
+.fashion-hero-container {
+  width: min(1320px, 92%);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* HERO CONTENT */
+
+.fashion-eyebrow {
+  color: var(--grey);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.fashion-hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(60px, 7.5vw, 100px);
+  line-height: 0.98;
+  font-weight: 500;
+  letter-spacing: -4px;
+  margin: 30px 0;
+}
+
+.fashion-hero-content h1 span {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.fashion-hero-content > p {
+  max-width: 410px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 32px;
+}
+
+/* BUTTONS */
+
+.fashion-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.fashion-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 17px 23px;
+  background: var(--black);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.fashion-primary-btn:hover {
+  background: var(--accent);
+  transform: translateY(-3px);
+}
+
+.fashion-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fashion-secondary-btn:hover {
+  color: var(--accent);
+}
+
+/* HERO NOTE */
+
+.fashion-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 75px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--grey);
+}
+
+.fashion-hero-note span {
+  width: 28px;
+  height: 1px;
+  background: var(--accent);
+}
+
+/* IMAGE */
+
+.fashion-hero-visual {
+  height: 570px;
+  position: relative;
+  background: #E9E5DF;
+}
+
+.fashion-hero-visual > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.fashion-image-caption {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  right: 25px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fashion-image-caption span {
+  color: var(--grey);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.fashion-image-caption h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin-top: 7px;
+}
+
+.fashion-image-caption > a {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: var(--black);
+  color: white;
+  transition: background 0.2s ease;
+}
+
+.fashion-image-caption > a:hover {
+  background: var(--accent);
+}
+
+.fashion-image-index {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: white;
+  padding: 10px 14px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .fashion-hero-container {
+    gap: 30px;
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .fashion-hero-visual {
+    height: 480px;
+  }
+
+  .fashion-hero-content h1 {
+    font-size: 66px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .fashion-hero {
+    padding: 45px 0 35px;
+  }
+
+  .fashion-hero-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .fashion-hero-content h1 {
+    font-size: clamp(60px, 14vw, 78px);
+    letter-spacing: -3px;
+    margin: 22px 0;
+  }
+
+  .fashion-hero-note {
+    margin-top: 35px;
+  }
+
+  .fashion-hero-visual {
+    height: 440px;
+  }
+
+  .fashion-image-caption {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 15px;
+  }
+
+  .fashion-image-caption h3 {
+    font-size: 19px;
+  }
+}

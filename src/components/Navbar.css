@@ -1,0 +1,178 @@
+
+.fashion-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #FFFFFF;
+}
+
+.fashion-announcement {
+  min-height: 34px;
+  padding: 8px 5%;
+  background: #171717;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+
+.fashion-announcement a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #FFFFFF;
+  font-weight: 700;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+.fashion-navbar {
+  border-bottom: 1px solid var(--border);
+  background: #FFFFFF;
+}
+
+.fashion-nav-container {
+  width: min(1320px, 92%);
+  height: 88px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.fashion-logo {
+  display: flex;
+  flex-direction: column;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+}
+
+.fashion-logo > span {
+  display: inline;
+  color: var(--accent);
+}
+
+.fashion-logo small {
+  margin-top: 3px;
+  font-size: 8px;
+  letter-spacing: 3px;
+  font-weight: 500;
+  color: var(--grey);
+}
+
+.fashion-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.fashion-nav-links a {
+  color: var(--black);
+  font-size: 12px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.fashion-nav-links a:hover {
+  color: var(--accent);
+}
+
+.fashion-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.fashion-nav-actions a {
+  position: relative;
+  display: flex;
+  color: var(--black);
+}
+
+.bag-count {
+  position: absolute;
+  top: -9px;
+  right: -10px;
+  width: 16px;
+  height: 16px;
+  display: grid;
+  place-items: center;
+  background: var(--black);
+  color: white;
+  border-radius: 50%;
+  font-size: 9px;
+}
+
+.fashion-menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: var(--black);
+}
+
+@media (max-width: 850px) {
+  .fashion-nav-container {
+    height: 75px;
+  }
+
+  .fashion-menu-toggle {
+    display: flex;
+    align-items: center;
+  }
+
+  .fashion-nav-links {
+    display: none;
+    position: absolute;
+    top: 109px;
+    left: 0;
+    width: 100%;
+    padding: 20px 5%;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .fashion-nav-links.open {
+    display: flex;
+  }
+
+  .fashion-nav-links a {
+    width: 100%;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .fashion-logo {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 450px) {
+  .fashion-announcement {
+    font-size: 8px;
+    letter-spacing: 0.7px;
+    gap: 8px;
+  }
+
+  .fashion-nav-container {
+    gap: 12px;
+  }
+
+  .fashion-nav-actions {
+    gap: 14px;
+  }
+}
+
+
+.fashion-nav-links a.active {
+  color: var(--accent);
+  font-weight: 700;
+}
+

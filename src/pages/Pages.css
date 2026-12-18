@@ -1,0 +1,223 @@
+
+/* COLLECTION PAGES */
+
+.collection-page {
+  background: #FFFFFF;
+  min-height: 75vh;
+  padding: 75px 0 100px;
+}
+
+.collection-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 55px;
+}
+
+.collection-heading h1 {
+  margin: 17px 0;
+  font-size: clamp(42px, 6vw, 68px);
+}
+
+.collection-heading > p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.collection-meta {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 0;
+  margin-top: 35px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  color: var(--grey);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 20px;
+}
+
+.collection-empty {
+  text-align: center;
+  padding: 70px 15px;
+  color: var(--grey);
+}
+
+/* STORY PAGE */
+
+.story-page {
+  background: #FFFFFF;
+}
+
+.story-hero {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  min-height: 600px;
+  background: #F5F5F3;
+}
+
+.story-hero-content {
+  padding: 70px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.story-hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 6vw, 82px);
+  font-weight: 500;
+  line-height: 1.05;
+  margin: 25px 0;
+}
+
+.story-hero-content h1 span {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.story-hero-content > p {
+  max-width: 430px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--black);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.story-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.story-hero-image {
+  min-height: 600px;
+  overflow: hidden;
+}
+
+.story-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.story-intro .container {
+  max-width: 850px;
+  text-align: center;
+}
+
+.story-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 20px 0;
+}
+
+.story-intro p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* BRAND VALUES */
+
+.values-section {
+  background: #F5F5F3;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.values-grid article {
+  padding: 25px 0;
+  border-top: 1px solid #DCDCD8;
+}
+
+.values-grid article > span {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.values-grid h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 500;
+  margin: 20px 0 12px;
+}
+
+.values-grid p {
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .story-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .story-hero-content {
+    padding: 65px 6%;
+  }
+
+  .story-hero-image {
+    min-height: 450px;
+    height: 450px;
+  }
+}
+
+@media (max-width: 550px) {
+  .collection-page {
+    padding: 55px 0 70px;
+  }
+
+  .collection-grid {
+    gap: 22px 12px;
+  }
+
+  .collection-meta {
+    font-size: 8px;
+    gap: 10px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .story-hero-content {
+    padding: 55px 5%;
+  }
+
+  .story-hero-image {
+    height: 380px;
+    min-height: 380px;
+  }
+}
