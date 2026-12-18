@@ -5,6 +5,7 @@ import Navbar from "./components/Navbar";
 import HomePage from "./pages/HomePage";
 import CollectionPage from "./pages/CollectionPage";
 import StoryPage from "./pages/StoryPage";
+import Footer from "./components/Footer";
 
 import "./App.css";
 
@@ -66,6 +67,7 @@ function App() {
 
         <Route path="/our-story" element={<StoryPage />} />
       </Routes>
+      <Footer />
     </BrowserRouter>
   );
 }
